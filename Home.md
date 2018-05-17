@@ -1,0 +1,3 @@
+Welcome to the IntentExtrasExample wiki!
+intentExtras is an application that does't do anything special ... 
+i don't know what to write here  
